@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/chroma/
+data/*.db
+data/*.log
+data/raw/
+data/processed/
+.venv/
+venv/
+*.egg-info/
+mlruns/
+.vscode/
